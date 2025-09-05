@@ -1,0 +1,22 @@
+# Dummy RSA Private Key (just a sample, not real)
+-----BEGIN RSA PRIVATE KEY-----
+MIIEpAIBAAKCAQEA7oKN1gStUtD3k3fp0xVqv0JdWJ6Sh7fYhz2u9/dOwrV0g61S
+9lLtNjGVxyvhgUgEqXxjZGRJbpEkNSzqvUE5bcGdq2rQOY3dU8mm3P3eoaH8AnBB
+Qkmw0lh0kxYbm84Xb5ayfC+aJ1lQX0vdtbNvs9/XfDFgSxQh17h9YmCpIZfjd5Fq
+Vk6cYWVau+3yQZ1IWsGhsSPWxcr/7Ap6gdGRuQu7EVD/y/Y5gIZJlXJlXg62M39Z
+yIgDsSoLlRWiLRQJ2zdVx6ohQ5Zz1hrwUzY3zWrtpbpqTfGvDT41Qe7POiOHOSyJ
+ey2Jd1F1ghUbqAiFqVltuPO5tb70VsAtaljcCzjEzEv5mHGZxXmR+e9wfa3TFCms
+dI1txA==
+-----END RSA PRIVATE KEY-----
+
+# Dummy Password (just for testing)
+password1234
+
+# Dummy API Access Token (just a sample)
+Bearer xya98z9v8sh93x1fnkuvsxZYZ1Yjcjvq5r1qa2u11v3wrfQXn7dgt2bTg7CvMkj
+
+# Dummy AWS Access Key ID
+AKIAIOSFODNN7EXAMPLE
+
+# Dummy AWS Secret Access Key
+wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
